@@ -1,22 +1,23 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Knowledge base",
-  "description": "Onboarding, employee handbook, HR guides, IT help, company policies, and department runbooks.",
+  "name": "FlexyPe Nexus",
+  "description": "The central hub for internal knowledge, documentation, standards, and collaboration across the organization.",
   "colors": {
     "primary": "#2f72ff",
     "light": "#5c94ff",
     "dark": "#255acc"
   },
   "favicon": "/favicon.ico",
+  "logo": {
+    "light": "/logo/flexy-light.svg",
+    "dark": "/logo/flexy-dark.svg"
+  },
   "icons": {
     "library": "lucide"
   },
   "metadata": {
     "timestamp": true
-  },
-  "contextual": {
-    "options": ["copy", "view", "assistant", "mcp", "add-mcp"]
   },
   "navigation": {
     "tabs": [
@@ -153,10 +154,6 @@
       }
     ]
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
   "navbar": {
     "links": [
       {
@@ -166,14 +163,15 @@
     ],
     "primary": {
       "type": "button",
-      "label": "Employee portal",
-      "href": "https://dashboard.mintlify.com"
+      "label": "Core Dashboard",
+      "href": "https://core.flexype.io"
     }
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/yourcompany",
-      "linkedin": "https://linkedin.com/company/yourcompany"
+      "x": "https://x.com/FlexyPe",
+      "linkedin": "https://linkedin.com/company/flexype",
+      "instagram": "https://www.instagram.com/flexype.io"
     }
   },
   "background": {
