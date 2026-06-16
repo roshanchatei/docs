@@ -1,0 +1,29 @@
+---
+title: "Payment flows"
+description: "How a transaction moves through the FlexyPe platform from checkout to settlement."
+---
+
+Understanding the lifecycle of a payment helps the team diagnose issues and answer merchant questions accurately.
+
+## The standard flow
+
+1. **Initiate** — The customer chooses a payment method at the merchant's checkout.
+2. **Authorize** — FlexyPe sends the payment to the provider for authorization.
+3. **Capture** — Once authorized, the amount is captured. Some merchants capture automatically; others capture manually.
+4. **Settle** — Captured funds are batched and settled to the merchant's account.
+5. **Reconcile** — The transaction appears in the dashboard with its final status and fees.
+
+## Payment statuses
+
+| Status | Meaning |
+|--------|---------|
+| Pending | Initiated, awaiting authorization |
+| Authorized | Approved, not yet captured |
+| Captured | Funds captured, awaiting settlement |
+| Settled | Funds paid out to the merchant |
+| Failed | Declined or errored — see [error codes](/troubleshooting/error-codes) |
+| Refunded | Fully or partially returned to the customer |
+
+## Refund flow
+
+A refund reverses a captured payment. It moves through `Pending` to `Refunded` once the provider confirms. Refunds can take several business days to reach the customer.

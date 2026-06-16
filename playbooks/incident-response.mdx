@@ -1,0 +1,33 @@
+---
+title: "Incident response"
+description: "What to do when something is broken in production."
+---
+
+An incident is anything that degrades payments or the platform for merchants. This playbook covers the first response.
+
+## 1. Confirm and declare
+
+- Confirm the issue is real and reproduces.
+- Declare an incident in the incident channel with a short summary.
+- Note the start time and visible impact.
+
+## 2. Assess severity
+
+| Severity | Meaning |
+|----------|---------|
+| SEV1 | Payments down or widespread failures |
+| SEV2 | Major feature degraded for many merchants |
+| SEV3 | Limited impact or a workaround exists |
+
+## 3. Respond
+
+- Assign an incident lead to coordinate.
+- Loop in [on-call engineering](/playbooks/escalations) for SEV1 and SEV2.
+- Keep the incident channel updated as things change.
+- Use [communication templates](/playbooks/communication-templates) for merchant updates.
+
+## 4. Resolve and review
+
+- Confirm the fix and that payments are flowing normally.
+- Close the incident with a final summary.
+- Schedule a brief review: what happened, why, and what prevents a repeat.

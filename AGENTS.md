@@ -1,33 +1,38 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> For Mintlify product knowledge (components, configuration, writing standards),
-> install the Mintlify skill: `npx skills add https://mintlify.com/docs`
-
-# Documentation project instructions
+# FlexyPe Nexus — documentation instructions
 
 ## About this project
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Run `mint dev` to preview locally
-- Run `mint broken-links` to check links
+- **FlexyPe Nexus** is FlexyPe's internal knowledge base for the team.
+- Pages are MDX files with YAML frontmatter.
+- Site configuration and navigation live in `docs.json`.
+- Audience is FlexyPe employees, not external customers. Write for internal readers.
+
+## Structure
+
+Content is organized into three tabs, each with its own top-level directory:
+
+- `knowledge-base/` — product documentation, features, payment flows, FAQs
+- `troubleshooting/` — common issues, error codes, known issues
+- `playbooks/` — merchant onboarding, escalations, incident response, communication templates
+
+Each tab has an `index.mdx` overview. Add new pages to both the directory and the matching `navigation.tabs` group in `docs.json`.
 
 ## Terminology
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- The site is **FlexyPe Nexus** (or just "Nexus"). The company is **FlexyPe**.
+- Say "teammate", "merchant", or "customer" — not "user" generically.
+- The internal app is the **Core Dashboard** (`core.flexype.io`).
 
 ## Style preferences
 
-{/* Add any project-specific style rules below */}
-
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
+- Use active voice and second person ("you").
+- Keep sentences concise — one idea per sentence.
+- Use sentence case for headings.
+- Bold for UI elements: Click **Settings**.
+- Code formatting for file names, commands, paths, error codes, and code references.
 
 ## Content boundaries
 
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+- Document internal processes and product knowledge for employees.
+- Do not include secrets, credentials, or individual personal data — link to the relevant system or owner instead.
+- Never expose internal escalation notes to merchants.

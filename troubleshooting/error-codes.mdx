@@ -1,0 +1,25 @@
+---
+title: "Error codes"
+description: "What each FlexyPe error code means and how to respond."
+---
+
+Look up an error code to understand the cause and the right next step.
+
+## Payment errors
+
+| Code | Meaning | What to do |
+|------|---------|-----------|
+| `card_declined` | The issuer declined the card | Ask the customer to retry or use another method |
+| `insufficient_funds` | Not enough balance | Customer should use a different card |
+| `expired_card` | Card past its expiry date | Customer updates card details |
+| `invalid_details` | Card number or CVV invalid | Customer re-enters details |
+| `fraud_suspected` | Flagged by fraud checks | Do not retry; advise the customer to contact their bank |
+
+## API errors
+
+| Code | Meaning | What to do |
+|------|---------|-----------|
+| `401_unauthorized` | Invalid or missing API key | Merchant checks their API credentials |
+| `404_not_found` | Resource does not exist | Verify the transaction or merchant ID |
+| `429_rate_limited` | Too many requests | Merchant should back off and retry |
+| `500_internal` | Platform error | Escalate via the [escalation playbook](/playbooks/escalations) |

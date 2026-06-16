@@ -1,0 +1,30 @@
+---
+title: "Escalations"
+description: "When to escalate an issue, to whom, and what to include."
+---
+
+Escalate when an issue is beyond your ability to resolve, affects payments, or a merchant is blocked. This playbook keeps escalations fast and consistent.
+
+## When to escalate
+
+- A payment or settlement issue you can't resolve from [common issues](/troubleshooting/common-issues).
+- A `500_internal` or other platform error.
+- A merchant is blocked from going live or processing payments.
+- Anything that looks like a production incident — see [incident response](/playbooks/incident-response).
+
+## Escalation levels
+
+| Level | Owner | Use for |
+|-------|-------|---------|
+| L1 | Support | First response, known issues, account questions |
+| L2 | Operations | Settlement issues, merchant blockers, process exceptions |
+| L3 | On-call engineering | Platform errors, outages, data issues |
+
+## What to include
+
+Always pass along:
+
+1. **What happened** — the issue and who's affected.
+2. **Steps to reproduce** — exact steps and any error codes.
+3. **Impact** — how many merchants or payments, and how urgent.
+4. **What you've tried** — so the next person doesn't repeat it.
